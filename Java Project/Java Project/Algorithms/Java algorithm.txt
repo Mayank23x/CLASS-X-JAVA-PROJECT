@@ -1,0 +1,170 @@
+Certainly! Here's a consolidated version of the algorithms for all 20 programs:
+
+1. Find the check digit from the first 14 digits of an IMEI number:
+   - Read the 14 digits of the IMEI number.
+   - Starting from the right, double every other digit.
+   - Sum all the digits, including the doubled digits.
+   - Multiply the sum by 9 and divide by 10.
+   - The remainder is the check digit.
+
+2. Generate Tribonacci Numbers:
+   - Initialize variables: a = 0, b = 0, c = 1.
+   - Print a (first Tribonacci number).
+   - Print b (second Tribonacci number).
+   - Print c (third Tribonacci number).
+   - Loop from i = 3 to 14 (or desired number of Tribonacci numbers).
+     - Calculate the next Tribonacci number: d = a + b + c.
+     - Print d.
+     - Update variables: a = b, b = c, c = d.
+   - End loop.
+
+3. Print a pattern based on a single-digit number:
+   - Read a single-digit number.
+   - Loop from i = 1 to the number.
+     - Loop from j = 1 to the number.
+       - Print the current number.
+     - Print j.
+     - End inner loop.
+   - End outer loop.
+
+4. Check the validity and type of a triangle based on three angles:
+   - Read three angles of a triangle.
+   - If the sum of the angles is equal to 180 degrees, continue.
+   - If all three angles are equal, print "Equilateral triangle."
+   - If any two angles are equal, print "Isosceles triangle."
+   - If all three angles are different, print "Scalene triangle."
+   - Otherwise, print "Not a valid triangle."
+
+5. Check the validity and type of a triangle based on three sides:
+   - Read three sides of a triangle.
+   - If the sum of any two sides is greater than the third side, continue.
+   - If the square of each side is less than the sum of the squares of the other two sides, print "Acute-angled triangle."
+   - If the square of any side is greater than the sum of the squares of the other two sides, print "Obtuse-angled triangle."
+   - If the square of any side is equal to the sum of the squares of the other two sides, print "Right-angled triangle."
+   - Otherwise, print "Not a valid triangle."
+
+6. Print the first 15 numbers of the Pell series:
+   - Initialize variables: a = 1, b = 2.
+   - Print a (first Pell number).
+   - Print b (second Pell number).
+   - Loop from i = 3 to 15 (or desired number of Pell numbers).
+     - Calculate the next Pell number: c = 2 * b + a.
+     - Print c.
+     - Update variables: a = b, b = c.
+   - End loop.
+
+7. Check if a number is a Palindrome or a Perfect number:
+   - Read a number.
+   - Convert the number to a string and reverse it.
+   - If the reversed string is equal to the original string, print "Palindrome number."
+   - Find the factors of the number and sum them.
+   - If the sum of factors is equal to the number, print "Perfect number."
+   - Otherwise, print "Neither a Palindrome nor a Perfect number."
+
+8. Remove odd digits from an integer:
+   - Read an integer.
+   - Convert the integer to a string.
+   - Initialize an empty string for the result.
+   - Loop through each character in the string.
+     - If the character is an even digit, append it to the result string.
+   - Convert the result string back to an integer and print it.
+
+9. Convert a positive whole number to binary and check if it is an Evil number:
+   - Read a positive whole number.
+   - Convert the number to its binary representation.
+   - Count the number of 1's in the binary representation.
+   - If the count of 1's is even, print "EVIL NUMBER."
+   - Otherwise, print "NOT AN EVIL NUMBER."
+
+10. Input 10 numbers into an integer array and find the sum of even and odd numbers separately:
+    - Create an integer array of size 10.
+    - Initialize variables: sumEven = 0, sumOdd = 0.
+    - Loop from i = 0 to 9.
+      - Read a number and store it in the array at index i.
+      - If the number is even, add it to sumEven.
+      - If the number is odd, add it to sumOdd.
+    - Print sumEven and sumOdd.
+
+11. Input 10 numbers into an integer array and find the frequency of each number:
+    - Create an integer array of size 10.
+    - Initialize an integer array called frequency with all elements set to 0.
+    - Loop from i = 0 to 9.
+      - Read a number and store it in the array at index i.
+      - Increment the corresponding frequency value in the frequency array.
+    - Loop from i = 0 to 9.
+      - Print the number and its frequency from the array and frequency array.
+
+12. Input 10 numbers into an integer array and separate even and odd numbers into two arrays:
+    - Create an integer array of size 10.
+    - Create two empty integer arrays: evenNumbers and oddNumbers.
+    - Loop from i = 0 to 9.
+      - Read a number and store it in the array at index i.
+      - If the number is even, add it to the evenNumbers array.
+      - If the number is odd, add it to the oddNumbers array.
+    - Print the original array, evenNumbers array, and oddNumbers array.
+
+13. Input 10 numbers into an integer array and print single-digit positive numbers not present in the array:
+    - Create an integer array of size 10.
+    - Loop from i = 0 to 9.
+      - Read a number and store it in the array at index i.
+    - Loop from i = 0 to 9.
+      - If the number i is not present in the array and i is a single-digit positive number, print i.
+
+14. Input the year of graduation and check its existence in a sorted array:
+    - Read the year of graduation.
+    - Create a sorted integer array with values [1982, 1987, 1993, 1996, 1999, 2003, 2006, 2007, 2009, 2010].
+    - Use the Binary Search technique to check if the input year exists in the array.
+    - If the year is found, print "Record exists."
+    - If the year is not found, print "Record does not exist."
+
+15. Input a sentence and count the number of vowels:
+    - Read a sentence.
+    - Convert the sentence to lowercase.
+    - Initialize a counter variable: count = 0.
+    - Loop through each character in the sentence.
+      - If the character is 'a', 'e', 'i', 'o', or 'u', increment count by 1.
+    - Print the count of vowels.
+
+16. Accept a word and print it in a
+
+ specific pattern:
+    - Read a word.
+    - Loop from i = 1 to the length of the word.
+      - Print a substring of the word from index i to the end.
+    - End loop.
+
+17. Accept a name and print the initials and title:
+    - Read a name.
+    - Split the name into an array of words.
+    - Initialize initials = "".
+    - Loop through each word in the array.
+      - Get the first character of the word and append it to initials.
+      - If it's not the last word, append ".".
+    - Get the last word from the array and store it in a variable called title.
+    - Print initials + " " + title.
+
+18. Input a sentence and display words that begin and end with the same alphabet:
+    - Read a sentence.
+    - Split the sentence into an array of words.
+    - Loop through each word in the array.
+      - If the first and last characters of the word are the same (ignoring case), print the word.
+
+19. Input a sentence and print the number of characters in the longest word:
+    - Read a sentence.
+    - Split the sentence into an array of words.
+    - Initialize maxCharacters = 0.
+    - Loop through each word in the array.
+      - If the length of the word is greater than maxCharacters, update maxCharacters.
+    - Print maxCharacters.
+
+20. Input a string, count and print the number of pairs of consecutive letters present in words:
+    - Read a string.
+    - Split the string into an array of words.
+    - Initialize count = 0.
+    - Loop through each word in the array.
+      - Loop from i = 0 to the length of the word - 2.
+        - Get the current character and the next character in the word.
+        - If the characters are consecutive and not equal to 'z' or 'Z', increment count by 1.
+    - Print count.
+
+These algorithms cover all 20 programs and can be easily copied and implemented in your Java project. Remember to handle input/output operations and any necessary validations for each program.

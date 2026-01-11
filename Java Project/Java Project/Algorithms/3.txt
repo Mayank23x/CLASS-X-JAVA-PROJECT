@@ -1,0 +1,31 @@
+Sure! Here's an easy-to-understand explanation of the Java program to generate a number pattern:
+
+**Number Pattern Explanation:**
+
+The `pattern` function generates a number pattern in the form of a right-angled triangle, where each row contains two parts:
+1. The first part consists of "1" repeated `(x - i)` times, where `i` is the current row number.
+2. The second part consists of the number `i` repeated `i` times.
+
+**Algorithm:**
+
+1. Start the function `pattern` with the input parameter `x`, which determines the number of rows in the pattern.
+
+2. Use two nested loops:
+   - The outer loop runs from `i = 1` to `i <= x`, iterating over each row of the pattern.
+   - The inner loop runs from `j = x` to `j > i`, printing "1 " `x - i` times, to form the first part of the row.
+   - After the first part, the inner loop continues from `j = 1` to `j <= i`, printing the number `i` `i` times, to form the second part of the row.
+
+3. Print a new line after each row is generated to move to the next line.
+
+**Example:**
+
+If we call the function `pattern(5)`, it will generate the following pattern:
+```
+1 1 1 1 1 
+1 2 2 2 2 
+1 2 3 3 3 
+1 2 3 4 4 
+1 2 3 4 5 
+```
+
+The pattern has five rows. In each row, the first part consists of "1" repeated `(5 - i)` times, and the second part consists of the number `i` repeated `i` times.

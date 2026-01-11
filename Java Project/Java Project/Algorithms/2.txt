@@ -1,0 +1,36 @@
+Sure! Here's an easy-to-understand explanation of the Java program to generate the Tribonacci series:
+
+**Tribonacci Series Explanation:**
+
+The Tribonacci series is a sequence of numbers where each number is the sum of the three preceding numbers. It starts with three initial values, and then each subsequent number is the sum of the previous three.
+
+**Algorithm:**
+
+1. Start the function `Tribo` with the input parameter `x`, which determines how many numbers of the Tribonacci series we want to generate.
+
+2. Initialize three variables `a`, `b`, and `c` to 0, 0, and 1, respectively. These three variables represent the three initial values of the Tribonacci series.
+
+3. Initialize a variable `sum` to 0. This variable will hold the sum of `a`, `b`, and `c` at each step.
+
+4. Print the first three initial values of the Tribonacci series: `a`, `b`, and `c`.
+
+5. Start a loop from `i = 2` (the third position) to `i <= x`. We start from 2 because we have already printed the first three initial values.
+
+6. Inside the loop, calculate the next number of the Tribonacci series:
+   - Add `a`, `b`, and `c`, and store the result in the `sum` variable.
+   - Print the value of `sum`, which is the next number in the Tribonacci series.
+
+7. Update the values of `a`, `b`, and `c` for the next iteration of the loop:
+   - `a` becomes the current value of `b`.
+   - `b` becomes the current value of `c`.
+   - `c` becomes the current value of `sum`.
+
+8. Repeat steps 6 to 7 for each number in the Tribonacci series until `i` reaches the value of `x`.
+
+**Example:**
+
+If we call the function `Tribo(8)`, it will generate the first 8 numbers of the Tribonacci series:
+```
+0, 0, 1, 1, 2, 4, 7, 13
+```
+The series starts with 0, 0, 1, and then each subsequent number is the sum of the previous three numbers (1 + 0 + 0 = 1, 1 + 0 + 1 = 2, 2 + 1 + 0 = 3, and so on).

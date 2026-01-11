@@ -1,0 +1,178 @@
+Home_Menu.main({ });
+===========MENU============
+1.IMEI NUMBER
+2.TRIBONACCI SERIES
+3.NUMBER PATTERN
+4.ANGLE OF TRIANGLE
+5.SIDE OF TRIANGLE
+6.PELL SERIES
+7.PALINDROME-PERFECT NUMBER
+8.REMOVE ODD DIGIT
+9.EVIL NUMBER
+10.ODD-EVEN SUM ARRAY
+11.NUMBER FREQUENCY ARRAY
+12.ODD-EVEN SEPERATION
+13.DIGIT-NOT PRESENT ARRAY
+14.RECORD YEAR
+15.VOWELS COUNT
+16.WORD-PATTERN
+17.SURNAME
+18.SAME LETTERS
+19.LONGEST WORD
+20.CONSECUTIVE LETTERS
+Enter the choice :1
+******1.IMEI NUMBER******
+Enter the 14-digit Number: 87896567842345
+Last IMEI digit: 1
+IMEI number with check digit: 878965678423451
+Enter the choice :2
+******2.TRIBONACCI SERIES******
+Enter the size : 10
+0, 0, 1, 1, 2, 4, 7, 13, 24, 44, 81, 149 
+Enter the choice :3
+******3.NUMBER PATTERN******
+Enter the single-digit size : 8
+1 1 1 1 1 1 1 1 
+1 1 1 1 1 1 2 2 
+1 1 1 1 1 3 3 3 
+1 1 1 1 4 4 4 4 
+1 1 1 5 5 5 5 5 
+1 1 6 6 6 6 6 6 
+1 7 7 7 7 7 7 7 
+8 8 8 8 8 8 8 8 
+Enter the choice :4
+******4.ANGLE OF TRIANGLE******
+Enter the 1st angle of Triangle : 90
+Enter the 2nd angle of Triangle : 60
+Enter the 3rd angle of Triangle : 30
+Triangle is possible
+It is an scalene triangle 
+Enter the choice :5
+******5.SIDE OF TRIANGLE******
+Enter the 1st side of triangle : 8
+Enter the 2nd side of triangle : 15
+Enter the 3rd side of triangle : 17
+Triangle is possible
+It is right-angled triangle 
+Enter the choice :6
+******6.PELL SERIES******
+Enter the size : 10
+1 2 5 12 29 70 169 408 985 2378 5741 13860 
+Enter the choice :7
+******7.PALINDROME-PERFECT NUMBER******
+=========MENU=========
+1.PALINDROME NUMBER
+2.PRIME NUMBER
+3.EXIT
+Enter the choice : 1
+Enter the number :101
+It is palindrome number 101
+Enter the choice :8
+******8.REMOVE ODD DIGIT******
+Enter the Number : 123456
+246
+Enter the choice :9
+******9.EVIL NUMBER******
+Enter the Number : 15
+Evil Number 15
+Enter the choice :10
+******10.ODD-EVEN SUM ARRAY******
+Enter the number : 12
+Enter the number : 123
+Enter the number : 8
+Enter the number : 7
+Enter the number : 10
+Enter the number : 20
+Enter the number : 50
+Enter the number : 60
+Enter the number : 70
+Enter the number : 80
+Sum of even number : 310
+Sum of odd number : 130
+Enter the choice :11
+******11.NUMBER FREQUENCY ARRAY******
+Enter the number : 1
+Enter the number : 2
+Enter the number : 3
+Enter the number : 3
+Enter the number : 3
+Enter the number : 2
+Enter the number : 2
+Enter the number : 3
+Enter the number : 2
+Enter the number : 1
+1 Frequency :2
+2 Frequency :4
+3 Frequency :4
+Enter the choice :12
+******12.ODD-EVEN SEPERATION*******
+Enter the number : 22
+Enter the number : 11
+Enter the number : 77
+Enter the number : 99
+Enter the number : 56
+Enter the number : 23
+Enter the number : 19
+Enter the number : 26
+Enter the number : 20
+Enter the number : 79
+Original Array contains: 22 11 77 99 56 23 19 26 20 79 
+Even Array contains: 22 56 26 20 
+Odd Array contains: 11 77 99 23 19 79  
+Enter the choice :13
+******13.DIGIT-NOT PRESENT ARRAY******
+Enter the number : 1
+Enter the number : 2
+Enter the number : 5
+Enter the number : 56
+Enter the number : 78
+Enter the number : 1
+Enter the number : 2
+Enter the number : 5
+Enter the number : 34
+Enter the number : 35
+Single-digit number not persent : 
+3 4 6 7 8 9  
+Enter the choice :14
+******14.RECORD YEAR******
+Enter the year (Find): 2006
+Record exist : 2006
+Enter the choice :15
+******15.VOWELS COUNT******
+Enter the Sentence : A apple a day keeps doctor away
+Words : A apple a day keeps doctor away
+Number of vowels are :11
+Enter the choice :16
+******16.WORD-PATTERN******
+Enter the Word : TRAIL
+L
+IL
+AIL
+RAIL
+TRAIL
+Enter the choice :17
+******17.SURNAME******
+Enter the Name 
+MAYANK KUMAR BAJPAI
+The full name is: MAYANK KUMAR BAJPAI
+Initials with surname is: M. K. Bajpai
+Enter the choice :18
+******18.SAME LETTERS******
+Enter the sentence : Aria and Nancy is my favourite kpop singers and dancers 
+Aria singers  
+Enter the choice :19
+******19.LONGEST WORD******
+Enter the sentence : India is my country
+The longest word: country
+Number of characters: 7
+Enter the choice :20
+******20.CONSECUTIVE PAIR******
+Enter the Sentence: Modem is an electronic device
+MODEM
+DEVICE
+Number of words containing consecutive letters: 2
+Enter the choice :21
+Invalid choice
+ENTER 1 FOR CONTINUE AND 0 FOR EXIT 
+0
+Thank you! For excuting the program. 

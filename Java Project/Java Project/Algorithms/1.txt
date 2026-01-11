@@ -1,0 +1,27 @@
+Sure, here's a simplified explanation of the Java program to calculate the check digit for an IMEI number:
+
+**Algorithm:**
+
+1. Start the function `calculateCheckDigit` with the input parameter `imeiNumber`.
+
+2. Check if the length of `imeiNumber` is exactly 14 digits. If it's not, show an error message saying "Invalid IMEI number. It should be exactly 14 digits long." and stop the calculation.
+
+3. Initialize two variables `sum` and `multiplier` to 0 and 1, respectively. These variables will help us in the calculations.
+
+4. Starting from the rightmost digit of `imeiNumber`, move towards the leftmost digit.
+
+5. For each digit:
+   - Double the digit if the current `multiplier` is 1 or keep it as it is if the `multiplier` is 2.
+   - Add the individual digits of the doubled number to the `sum`.
+
+6. Toggle the value of `multiplier` between 1 and 2 for every other digit. So, the first digit will be doubled, the second digit won't be doubled, the third digit will be doubled, and so on.
+
+7. Repeat the doubling and summing process for each digit in `imeiNumber`.
+
+8. After processing all digits, calculate the check digit by taking the modulus of `sum` multiplied by 9, i.e., `checkDigit = (sum * 9) % 10`.
+
+9. Append the `checkDigit` to the end of the `imeiNumber` to get the complete IMEI number with the check digit.
+
+10. Display the value of `checkDigit` and the `imeiNumber` with the check digit.
+
+Now, the `calculateCheckDigit` function can calculate the check digit for any valid 14-digit IMEI number passed as input. If the input IMEI number is not exactly 14 digits long, it will display an error message indicating that the IMEI number is invalid.
